@@ -2,7 +2,9 @@
   "name": "og-image-878",
   "private": true,
   "type": "module",
-  "scripts": { "dev": "nuxt dev" },
+  "scripts": {
+    "dev": "nuxt dev"
+  },
   "dependencies": {
     "@nuxt/devtools": "4.3.0",
     "@nuxtjs/seo": "6.1.0",
@@ -10,5 +12,8 @@
     "nuxt": "4.7.1",
     "nuxt-og-image": "7.3.1",
     "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "nuxtseo-devtools-host": "^1.0.4"
   }
 }
